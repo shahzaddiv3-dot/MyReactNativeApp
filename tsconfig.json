@@ -1,0 +1,8 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": ["jest"]
+  },
+  "include": ["**/*.ts", "**/*.tsx", "src/features/auth/ProfileScreen.jsx", "src/features/auth/HomeScreen.jsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
